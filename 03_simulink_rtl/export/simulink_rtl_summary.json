@@ -1,0 +1,19 @@
+{
+  "matlab_version": "25.1.0.2973910 (R2025a) Update 1",
+  "simulink_model": "03_simulink_rtl/ris_6g_beam_controller.slx",
+  "hdl_subsystem": "ris_6g_beam_controller/RIS_Controller_DUT",
+  "generated_verilog": "03_simulink_rtl/hdlsrc/ris_6g_beam_controller/RIS_Controller_DUT.v",
+  "fixed_point_format": "gx,gy,bias: sfix16_En13 | g_quad: sfix16_En15 | phase_acc: sfix28_En13 -> ufix13_En13 -> ufix6 LUT -> ufix2 state",
+  "total_tested_decisions": 15360,
+  "bit_mismatches_vs_golden": 0,
+  "pipeline_latency_cycles": 3,
+  "frame_256_cycles": 259,
+  "demo_waypoint": 35,
+  "demo_s_east4th_m": 88.169,
+  "demo_snr_noris_db": 10.668,
+  "demo_snr_ris_hw_db": 24.861,
+  "demo_64qam_evm_noris_pct": 29.82,
+  "demo_64qam_evm_ris_hw_pct": 5.61,
+  "demo_64qam_ber_noris": 0.14274088541666666,
+  "demo_64qam_ber_ris_hw": 0
+}

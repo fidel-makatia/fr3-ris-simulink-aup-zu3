@@ -1,0 +1,43 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Mon Dec 14 17:52:47 2026
+| Host         : Makatia running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/fidel/.gemini/antigravity/scratch/fr3-ris-simulink-aup-zu3/04_fpga_hil/export/utilization_hier_post_impl.rpt
+| Design       : sys_wrapper
+| Device       : xczu3eg-sfvc784-2-e
+| Speed File   : -2
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------------------------+----------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+|                  Instance                  |                          Module                          | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | URAM | DSP Blocks |
++--------------------------------------------+----------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+| sys_wrapper                                |                                                    (top) |       1227 |       1226 |       0 |    1 | 1379 |      0 |      0 |    0 |          4 |
+|   (sys_wrapper)                            |                                                    (top) |          0 |          0 |       0 |    0 |    0 |      0 |      0 |    0 |          0 |
+|   sys_i                                    |                                                      sys |       1227 |       1226 |       0 |    1 | 1379 |      0 |      0 |    0 |          4 |
+|     ris_hil                                |                                            sys_ris_hil_0 |        788 |        788 |       0 |    0 |  917 |      0 |      0 |    0 |          4 |
+|       inst                                 |                            sys_ris_hil_0_ris_axi_hil_top |        788 |        788 |       0 |    0 |  917 |      0 |      0 |    0 |          4 |
+|         (inst)                             |                            sys_ris_hil_0_ris_axi_hil_top |        420 |        420 |       0 |    0 |  864 |      0 |      0 |    0 |          0 |
+|         u_simulink_ris_dut                 |                         sys_ris_hil_0_RIS_Controller_DUT |        368 |        368 |       0 |    0 |   53 |      0 |      0 |    0 |          4 |
+|     smc0                                   |                                               sys_smc0_0 |        426 |        426 |       0 |    0 |  429 |      0 |      0 |    0 |          0 |
+|       inst                                 |                                       sys_smc0_0_bd_e794 |        426 |        426 |       0 |    0 |  429 |      0 |      0 |    0 |          0 |
+|         sc_ul                              |                               sys_smc0_0_bd_e794_sc_ul_0 |        426 |        426 |       0 |    0 |  429 |      0 |      0 |    0 |          0 |
+|           inst                             |                       sys_smc0_0_sc_ultralite_v1_0_1_top |        426 |        426 |       0 |    0 |  429 |      0 |      0 |    0 |          0 |
+|             gen_axi_full_nxm.sasd_inst     |                 sys_smc0_0_sc_ultralite_v1_0_1_sasd_lite |        426 |        426 |       0 |    0 |  427 |      0 |      0 |    0 |          0 |
+|               (gen_axi_full_nxm.sasd_inst) |                 sys_smc0_0_sc_ultralite_v1_0_1_sasd_lite |        138 |        138 |       0 |    0 |  274 |      0 |      0 |    0 |          0 |
+|               gen_read.arctrl_mux          |   sys_smc0_0_sc_ultralite_v1_0_1_mux_hot__parameterized5 |        141 |        141 |       0 |    0 |   13 |      0 |      0 |    0 |          0 |
+|               gen_write.awctrl_mux         | sys_smc0_0_sc_ultralite_v1_0_1_mux_hot__parameterized5_1 |         69 |         69 |       0 |    0 |   13 |      0 |      0 |    0 |          0 |
++--------------------------------------------+----------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

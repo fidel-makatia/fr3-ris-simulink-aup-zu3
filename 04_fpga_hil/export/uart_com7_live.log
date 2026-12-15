@@ -1,0 +1,12 @@
+
+=== AUP-ZU3 (XCZU3EG) 6G FR3 256-ELEMENT RIS HARDWARE-IN-THE-LOOP ===
+PL_STATUS_INIT=0x60250000
+WP,0,s_dm=340,cyc=259,gre=-1016970,gim=13884,err=0
+WP,10,s_dm=499,cyc=259,gre=-993656,gim=93600,err=0
+WP,20,s_dm=659,cyc=259,gre=-1074085,gim=112570,err=0
+WP,30,s_dm=818,cyc=259,gre=-1096135,gim=73156,err=0
+WP,40,s_dm=977,cyc=259,gre=-965432,gim=-26612,err=0
+WP,50,s_dm=1137,cyc=259,gre=-969701,gim=5649,err=0
+WP,59,s_dm=1280,cyc=259,gre=-1076493,gim=83697,err=0
+SUMMARY,decisions=15360,mismatches=0,min_cyc=259,max_cyc=259
+AUP_ZU3_HIL_DONE

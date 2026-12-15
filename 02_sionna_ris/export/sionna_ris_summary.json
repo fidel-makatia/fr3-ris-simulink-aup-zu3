@@ -1,0 +1,41 @@
+{
+  "scene": "Downtown Austin 3D Twin \u2014 Congress Ave & East 4th St High-Rise Canyon (310 m x 260 m)",
+  "ray_tracer": "NVIDIA Sionna RT 2.2.1 (max_depth=4, UTD wedge diffraction enabled)",
+  "carrier_ghz": 7.5,
+  "bandwidth_mhz": 100.0,
+  "num_subcarriers": 16,
+  "tx_power_dbm": 38.0,
+  "noise_floor_dbm": -87.0,
+  "bs_array": "32-port (4x8) FR3 directional sector on South Congress Ave",
+  "bs_pos_m": [
+    -27.5,
+    -20.81,
+    16.0
+  ],
+  "ris_array": "16x16 (256-element) Ansys HFSS 2-Bit Varactor Metasurface, pitch=18.0 mm",
+  "ris_pos_m": [
+    -16.38,
+    83.62,
+    11.5
+  ],
+  "ris_normal": [
+    0.7626,
+    -0.6469,
+    0.0
+  ],
+  "bs_to_ris_dist_m": 105.12,
+  "bs_to_ris_theta_inc_deg": 55.81,
+  "trajectory_waypoints": 60,
+  "median_snr_no_ris_db": 10.77,
+  "median_snr_specular_metal_db": 6.07,
+  "median_snr_hfss_2bit_naive_db": 27.27,
+  "median_snr_hfss_2bit_coupled_db": 27.46,
+  "median_snr_ideal_continuous_ris_db": 30.52,
+  "median_ris_snr_gain_db": 15.31,
+  "p90_ris_snr_gain_db": 19.46,
+  "hfss_hardware_penalty_vs_ideal_db": 3.58,
+  "coupled_lut_gain_over_naive_db": 0.18,
+  "coverage_64qam_18db_before_pct": 16.7,
+  "coverage_64qam_18db_after_pct": 100.0,
+  "elapsed_sec": 13.52
+}

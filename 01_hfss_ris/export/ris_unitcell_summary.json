@@ -1,0 +1,109 @@
+{
+  "solver": "Ansys HFSS 2025 R2 (3D FEM Driven Modal, Periodic Lattice Pair + De-embedded Floquet Port)",
+  "center_freq_ghz": 7.5,
+  "band_ghz": [
+    6.8,
+    8.2
+  ],
+  "num_freq_points": 71,
+  "inc_angles_deg": [
+    0.0,
+    20.0,
+    40.0
+  ],
+  "active_floquet_mode": 1,
+  "cv_phase_swing_deg": 326.2737036424303,
+  "unit_cell_geometry_mm": {
+    "pitch_x": 18.0,
+    "pitch_y": 18.0,
+    "substrate": "Rogers RO4350B (eps_r=3.66, tan_d=0.0037)",
+    "substrate_thickness_h": 2.54,
+    "patch_width_wx": 15.0,
+    "patch_half_length_ly": 8.25,
+    "varactor_slot_gap_y": 0.6,
+    "varactor_bridge_width_x": 1.1
+  },
+  "states_2bit": [
+    {
+      "state": 0,
+      "bits": "00",
+      "v_bias_v": 1.48,
+      "c_j_pf": 0.42886475648349986,
+      "r_s_ohm": 2.1409547738693466,
+      "l_s_nh": 0.85,
+      "gamma_7p5g_mag_db": -3.7956554891272,
+      "gamma_7p5g_phase_deg": -33.586015484626536,
+      "phase_quant_err_deg": -1.5860154846265289,
+      "broadband_7p5g": {
+        "theta0_mag_db": -3.7956554891272014,
+        "theta0_phase_deg": -33.586015484626536,
+        "theta0_rel_phase_deg": 0.0,
+        "theta20_mag_db": -3.1292013200835935,
+        "theta20_rel_phase_deg": 0.0,
+        "theta40_mag_db": -5.71699021188394,
+        "theta40_rel_phase_deg": 0.0
+      }
+    },
+    {
+      "state": 1,
+      "bits": "01",
+      "v_bias_v": 0.0,
+      "c_j_pf": 2.392,
+      "r_s_ohm": 2.55,
+      "l_s_nh": 0.85,
+      "gamma_7p5g_mag_db": -0.3227111651011999,
+      "gamma_7p5g_phase_deg": -125.48817306061548,
+      "phase_quant_err_deg": -3.4881730606154804,
+      "broadband_7p5g": {
+        "theta0_mag_db": -0.3227111651011999,
+        "theta0_phase_deg": -125.48817306061548,
+        "theta0_rel_phase_deg": 268.09784242401105,
+        "theta20_mag_db": -0.2879553449410938,
+        "theta20_rel_phase_deg": 291.83251799508935,
+        "theta40_mag_db": -0.41329826833393984,
+        "theta40_rel_phase_deg": 226.35086007236103
+      }
+    },
+    {
+      "state": 2,
+      "bits": "10",
+      "v_bias_v": 2.15,
+      "c_j_pf": 0.2972795095035201,
+      "r_s_ohm": 2.0413978494623657,
+      "l_s_nh": 0.85,
+      "gamma_7p5g_mag_db": -1.6908767046614943,
+      "gamma_7p5g_phase_deg": 144.17180712678706,
+      "phase_quant_err_deg": -3.82819287321297,
+      "broadband_7p5g": {
+        "theta0_mag_db": -1.6908767046614916,
+        "theta0_phase_deg": 144.1718071267871,
+        "theta0_rel_phase_deg": 177.75782261141362,
+        "theta20_mag_db": -1.2623321265048002,
+        "theta20_rel_phase_deg": 213.18668543600725,
+        "theta40_mag_db": -0.990087617721822,
+        "theta40_rel_phase_deg": 150.14867912724077
+      }
+    },
+    {
+      "state": 3,
+      "bits": "11",
+      "v_bias_v": 1.8,
+      "c_j_pf": 0.35472580284453165,
+      "r_s_ohm": 2.08953488372093,
+      "l_s_nh": 0.85,
+      "gamma_7p5g_mag_db": -4.937390687042286,
+      "gamma_7p5g_phase_deg": 67.03306025385523,
+      "phase_quant_err_deg": 9.033060253855183,
+      "broadband_7p5g": {
+        "theta0_mag_db": -4.937390687042286,
+        "theta0_phase_deg": 67.03306025385523,
+        "theta0_rel_phase_deg": 100.61907573848177,
+        "theta20_mag_db": -6.598661924589761,
+        "theta20_rel_phase_deg": 77.47502483596497,
+        "theta40_mag_db": -3.946454904917973,
+        "theta40_rel_phase_deg": 83.55649689488752
+      }
+    }
+  ],
+  "elapsed_sec": 808.94
+}

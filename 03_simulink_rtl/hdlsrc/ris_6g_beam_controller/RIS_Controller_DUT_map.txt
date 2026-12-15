@@ -1,0 +1,1 @@
+ris_6g_beam_controller/RIS_Controller_DUT --> RIS_Controller_DUT
