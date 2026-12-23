@@ -1,0 +1,6 @@
+snr_db,metric,baseline_value,proposed_fpga_value
+10.0,Effective Beamformed SNR_dB (higher better),8.0358,21.06
+14.0,Effective Beamformed SNR_dB (higher better),12.0358,25.06
+18.0,Effective Beamformed SNR_dB (higher better),16.0358,29.06
+22.0,Effective Beamformed SNR_dB (higher better),20.0358,33.06
+26.0,Effective Beamformed SNR_dB (higher better),24.0358,37.06

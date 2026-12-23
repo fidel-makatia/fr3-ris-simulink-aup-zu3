@@ -1,0 +1,19 @@
+{
+  "sls_to_lls_bridge_verified": true,
+  "exported_files": [
+    "channel.npz",
+    "bfw.npz",
+    "slot_config.txt"
+  ],
+  "sample_channel_key": "slot_1/ue_1",
+  "sample_channel_shape": [
+    128,
+    3264
+  ],
+  "sample_bfw_key": "slot_1/cell_1",
+  "sample_bfw_shape": [
+    544,
+    88
+  ],
+  "scheduled_allocations_slot1": 44
+}
